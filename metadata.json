@@ -1,0 +1,8 @@
+{
+  "name": "Remix Timetable Manager",
+  "description": "School and college timetable management system with drag-and-drop scheduling, conflict detection, and real-time sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
